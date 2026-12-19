@@ -1,0 +1,601 @@
+:root,
+[data-theme="light"] {
+  color-scheme: light;
+
+  /* Primary: azul marino */
+  --md-sys-color-primary: #123a5a;
+  --md-sys-color-on-primary: #ffffff;
+  --md-sys-color-primary-container: #cde7f8;
+  --md-sys-color-on-primary-container: #001e2f;
+
+  /* Secondary: dorado sobrio */
+  --md-sys-color-secondary: #705d00;
+  --md-sys-color-on-secondary: #ffffff;
+  --md-sys-color-secondary-container: #f3df9b;
+  --md-sys-color-on-secondary-container: #221b00;
+
+  /* Tertiary: dorado de accion */
+  --md-sys-color-tertiary: #8a6800;
+  --md-sys-color-on-tertiary: #ffffff;
+  --md-sys-color-tertiary-container: #ffe08a;
+  --md-sys-color-on-tertiary-container: #251a00;
+
+  /* Background y superficies */
+  --md-sys-color-background: #faf9f6;
+  --md-sys-color-on-background: #1b1c1e;
+  --md-sys-color-surface: #faf9f6;
+  --md-sys-color-on-surface: #1b1c1e;
+  --md-sys-color-surface-variant: #e3e7ea;
+  --md-sys-color-on-surface-variant: #41484d;
+  --md-sys-color-surface-container-lowest: #ffffff;
+  --md-sys-color-surface-container-low: #f4f3f0;
+  --md-sys-color-surface-container: #eeedea;
+  --md-sys-color-surface-container-high: #e8e7e4;
+  --md-sys-color-surface-container-highest: #e2e1de;
+
+  /* Bordes e inversos */
+  --md-sys-color-outline: #71787e;
+  --md-sys-color-outline-variant: #c1c7cc;
+  --md-sys-color-inverse-surface: #303033;
+  --md-sys-color-inverse-on-surface: #f2f0ed;
+  --md-sys-color-inverse-primary: #8cb9d9;
+  --md-sys-color-shadow: #000000;
+  --md-sys-color-scrim: #000000;
+
+  /* Error */
+  --md-sys-color-error: #ba1a1a;
+  --md-sys-color-on-error: #ffffff;
+  --md-sys-color-error-container: #ffdad6;
+  --md-sys-color-on-error-container: #410002;
+
+  /* Estados adicionales */
+  --app-color-success: #4f8a68;
+  --app-color-on-success: #ffffff;
+  --app-color-success-container: #d1ebdd;
+  --app-color-on-success-container: #0d3522;
+  --app-color-warning: #8a6800;
+  --app-color-on-warning: #ffffff;
+  --app-color-info: #3e6380;
+  --app-color-on-info: #ffffff;
+
+  /* Accion premium */
+  --app-color-gold-action: #c9a227;
+  --app-color-on-gold-action: #171202;
+  --app-color-gold-hover: #b18b16;
+  --app-color-gold-disabled: #c3b98f;
+
+  /* Tipografia */
+  --md-sys-typescale-font-family: Inter, Roboto, Arial, sans-serif;
+  --md-sys-typescale-display-font-family: Georgia, "Times New Roman", serif;
+
+  /* Shape MD3 */
+  --md-sys-shape-corner-extra-small: 4px;
+  --md-sys-shape-corner-small: 8px;
+  --md-sys-shape-corner-medium: 12px;
+  --md-sys-shape-corner-large: 16px;
+  --md-sys-shape-corner-extra-large: 28px;
+  --md-sys-shape-corner-full: 999px;
+
+  /* Elevation */
+  --md-sys-elevation-1: 0 1px 3px rgb(0 0 0 / 0.12);
+  --md-sys-elevation-2: 0 2px 6px rgb(0 0 0 / 0.16);
+  --md-sys-elevation-3: 0 6px 18px rgb(0 0 0 / 0.18);
+
+  /* Interaccion */
+  --md-sys-state-hover-opacity: 0.08;
+  --md-sys-state-focus-opacity: 0.12;
+  --md-sys-state-pressed-opacity: 0.12;
+  --md-sys-state-disabled-opacity: 0.38;
+}
+
+[data-theme="dark"] {
+  color-scheme: dark;
+
+  --md-sys-color-primary: #8cb9d9;
+  --md-sys-color-on-primary: #002f49;
+  --md-sys-color-primary-container: #123a5a;
+  --md-sys-color-on-primary-container: #cde7f8;
+
+  --md-sys-color-secondary: #e2c45f;
+  --md-sys-color-on-secondary: #3b2f00;
+  --md-sys-color-secondary-container: #594700;
+  --md-sys-color-on-secondary-container: #f3df9b;
+
+  --md-sys-color-tertiary: #c9a227;
+  --md-sys-color-on-tertiary: #342a00;
+  --md-sys-color-tertiary-container: #5a4900;
+  --md-sys-color-on-tertiary-container: #ffe08a;
+
+  --md-sys-color-background: #0d0d0d;
+  --md-sys-color-on-background: #f5f1e8;
+  --md-sys-color-surface: #181a1f;
+  --md-sys-color-on-surface: #f5f1e8;
+  --md-sys-color-surface-variant: #22252b;
+  --md-sys-color-on-surface-variant: #b8c3cc;
+  --md-sys-color-surface-container-lowest: #08090b;
+  --md-sys-color-surface-container-low: #111318;
+  --md-sys-color-surface-container: #181a1f;
+  --md-sys-color-surface-container-high: #22252b;
+  --md-sys-color-surface-container-highest: #2c3037;
+
+  --md-sys-color-outline: #84909a;
+  --md-sys-color-outline-variant: #354452;
+  --md-sys-color-inverse-surface: #e1e4e8;
+  --md-sys-color-inverse-on-surface: #292c31;
+  --md-sys-color-inverse-primary: #3e6380;
+  --md-sys-color-shadow: #000000;
+  --md-sys-color-scrim: #000000;
+
+  --md-sys-color-error: #ffb4ab;
+  --md-sys-color-on-error: #690005;
+  --md-sys-color-error-container: #93000a;
+  --md-sys-color-on-error-container: #ffdad6;
+
+  --app-color-success: #76ad8c;
+  --app-color-on-success: #082f1d;
+  --app-color-success-container: #1d5035;
+  --app-color-on-success-container: #d1ebdd;
+  --app-color-warning: #c9a227;
+  --app-color-on-warning: #171202;
+  --app-color-info: #8cb9d9;
+  --app-color-on-info: #002f49;
+
+  --app-color-gold-action: #c9a227;
+  --app-color-on-gold-action: #171202;
+  --app-color-gold-hover: #e0ba3b;
+  --app-color-gold-disabled: #655a3a;
+
+  --md-sys-elevation-1: 0 1px 3px rgb(0 0 0 / 0.4);
+  --md-sys-elevation-2: 0 3px 9px rgb(0 0 0 / 0.45);
+  --md-sys-elevation-3: 0 8px 24px rgb(0 0 0 / 0.5);
+}
+
+/* Base opcional lista para usar */
+* {
+  box-sizing: border-box;
+}
+
+html {
+  background: var(--md-sys-color-background);
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: var(--md-sys-color-background);
+  color: var(--md-sys-color-on-background);
+  font-family: var(--md-sys-typescale-font-family);
+}
+
+h1,
+h2,
+h3 {
+  color: var(--md-sys-color-on-surface);
+}
+
+h1,
+.display-title {
+  font-family: var(--md-sys-typescale-display-font-family);
+}
+
+::selection {
+  background: var(--md-sys-color-tertiary-container);
+  color: var(--md-sys-color-on-tertiary-container);
+}
+
+:focus-visible {
+  outline: 3px solid var(--md-sys-color-primary);
+  outline-offset: 3px;
+}
+
+/* Componentes para la agenda */
+.app-surface {
+  background: var(--md-sys-color-surface);
+  color: var(--md-sys-color-on-surface);
+}
+
+.app-card {
+  background: var(--md-sys-color-surface-container);
+  color: var(--md-sys-color-on-surface);
+  border: 1px solid var(--md-sys-color-outline-variant);
+  border-radius: var(--md-sys-shape-corner-large);
+  box-shadow: var(--md-sys-elevation-1);
+}
+
+.app-card--selected {
+  border: 2px solid var(--md-sys-color-tertiary);
+  background: color-mix(
+    in srgb,
+    var(--md-sys-color-tertiary-container) 18%,
+    var(--md-sys-color-surface-container)
+  );
+}
+
+.app-button {
+  min-height: 44px;
+  border: 0;
+  border-radius: var(--md-sys-shape-corner-full);
+  padding: 0 22px;
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background-color 150ms ease, color 150ms ease,
+    transform 100ms ease, opacity 150ms ease;
+}
+
+.app-button:active {
+  transform: scale(0.98);
+}
+
+.app-button--primary {
+  background: var(--app-color-gold-action);
+  color: var(--app-color-on-gold-action);
+}
+
+.app-button--primary:hover {
+  background: var(--app-color-gold-hover);
+}
+
+.app-button--secondary {
+  background: var(--md-sys-color-primary-container);
+  color: var(--md-sys-color-on-primary-container);
+}
+
+.app-button--outlined {
+  border: 1px solid var(--md-sys-color-outline);
+  background: transparent;
+  color: var(--md-sys-color-on-surface);
+}
+
+.app-button:disabled {
+  cursor: not-allowed;
+  background: var(--app-color-gold-disabled);
+  color: color-mix(
+    in srgb,
+    var(--md-sys-color-on-surface) 38%,
+    transparent
+  );
+  opacity: var(--md-sys-state-disabled-opacity);
+}
+
+.app-input {
+  width: 100%;
+  min-height: 48px;
+  border: 1px solid var(--md-sys-color-outline);
+  border-radius: var(--md-sys-shape-corner-medium);
+  background: var(--md-sys-color-surface-container-low);
+  color: var(--md-sys-color-on-surface);
+  padding: 12px 14px;
+  font: inherit;
+}
+
+.app-input::placeholder {
+  color: var(--md-sys-color-on-surface-variant);
+}
+
+.app-input:focus {
+  border-color: var(--md-sys-color-primary);
+}
+
+.booking-date--selected {
+  border-color: var(--md-sys-color-primary);
+  background: var(--md-sys-color-primary-container);
+  color: var(--md-sys-color-on-primary-container);
+}
+
+.booking-time {
+  min-height: 42px;
+  border: 1px solid var(--md-sys-color-tertiary);
+  border-radius: var(--md-sys-shape-corner-full);
+  background: transparent;
+  color: var(--md-sys-color-on-surface);
+  font-weight: 700;
+}
+
+.booking-time:hover,
+.booking-time--selected {
+  background: var(--app-color-gold-action);
+  color: var(--app-color-on-gold-action);
+}
+
+.booking-time:disabled,
+.booking-time--occupied {
+  cursor: not-allowed;
+  border-color: #36383d;
+  background: #25272b;
+  color: #686b70;
+  text-decoration: line-through;
+}
+
+.status-success {
+  background: var(--app-color-success-container);
+  color: var(--app-color-on-success-container);
+  border: 1px solid var(--app-color-success);
+}
+
+.status-error {
+  background: var(--md-sys-color-error-container);
+  color: var(--md-sys-color-on-error-container);
+  border: 1px solid var(--md-sys-color-error);
+}
+
+.price,
+.premium-accent {
+  color: var(--md-sys-color-tertiary);
+}
+
+.text-secondary {
+  color: var(--md-sys-color-on-surface-variant);
+}
+
+/* =========================================
+   ESTILOS DE NAVBAR
+   ========================================= */
+.bc-navbar {
+  position: sticky;
+  top: 0;
+  z-index: 2000;
+  width: 100%;
+  border-bottom: 1px solid var(--md-sys-color-outline-variant);
+  background-color: var(--md-sys-color-background);
+}
+
+.bc-navbar__container {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 0 24px;
+  height: 80px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.bc-navbar__brand {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  text-decoration: none;
+}
+
+.bc-navbar__logo-wrapper {
+  width: 48px;
+  height: 48px;
+  border-radius: var(--md-sys-shape-corner-full);
+  overflow: hidden;
+  border: 1px solid var(--app-color-gold-action);
+  padding: 2px;
+  background-color: var(--md-sys-color-surface-container-lowest);
+  flex-shrink: 0;
+}
+
+.bc-navbar__logo {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: var(--md-sys-shape-corner-full);
+}
+
+.bc-navbar__brand-text {
+  display: flex;
+  flex-direction: column;
+}
+
+/* Título del navbar en dorado */
+.bc-navbar__title {
+  font-family: var(--md-sys-typescale-display-font-family);
+  font-size: 1.125rem;
+  letter-spacing: 0.18em;
+  font-weight: 600;
+  color: var(--app-color-gold-action); 
+  line-height: 1.2;
+}
+
+/* 👇 AQUÍ ESTÁ EL CAMBIO DEL SUBTÍTULO 👇 */
+.bc-navbar__subtitle {
+  font-size: 0.625rem;
+  letter-spacing: 0.25em;
+  color: var(--md-sys-color-on-background); /* Dorado claro / Beige del mockup */
+  text-transform: uppercase;
+  font-weight: 500;
+  margin-top: 2px;
+}
+
+.bc-navbar__nav {
+  display: flex;
+  align-items: center;
+  gap: 32px;
+}
+
+.bc-navbar__link {
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.2em;
+  font-weight: 500;
+  padding-bottom: 4px;
+  text-decoration: none;
+  color: var(--md-sys-color-on-surface-variant);
+  background: transparent;
+  border: none;
+  border-bottom: 2px solid transparent;
+  cursor: pointer;
+  transition: color 150ms ease, border-color 150ms ease;
+}
+
+.bc-navbar__link:hover {
+  color: var(--md-sys-color-on-background);
+  border-bottom-color: var(--app-color-gold-action);
+}
+
+.bc-navbar__link--active {
+  color: var(--app-color-gold-action);
+  border-bottom-color: var(--app-color-gold-action);
+}
+
+.bc-navbar__actions {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.bc-navbar__cta {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.15em;
+}
+
+.bc-navbar__account-btn {
+  width: 40px;
+  height: 40px;
+  border-radius: var(--md-sys-shape-corner-full);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid var(--md-sys-color-outline-variant);
+  background-color: var(--md-sys-color-surface);
+  color: var(--app-color-gold-action);
+  cursor: pointer;
+  transition: background-color 150ms ease, border-color 150ms ease;
+}
+
+.bc-navbar__account-btn:hover {
+  border-color: var(--app-color-gold-action);
+  background-color: var(--md-sys-color-surface-variant);
+}
+
+.bc-navbar__account-btn--signed-in {
+  width: auto;
+  gap: 8px;
+  padding: 0 12px;
+}
+
+.bc-navbar__account-name {
+  max-width: 180px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  font-size: 0.8rem;
+}
+
+.bc-navbar__icon {
+  width: 20px;
+  height: 20px;
+  fill: currentColor;
+}
+
+.bc-navbar__mobile-btn {
+  display: none;
+  background: transparent;
+  border: none;
+  color: var(--md-sys-color-on-surface-variant);
+  cursor: pointer;
+  padding: 8px;
+}
+
+.bc-navbar__mobile-menu {
+  border-top: 1px solid var(--md-sys-color-outline-variant);
+  background-color: var(--md-sys-color-background);
+  padding: 12px 16px 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.bc-navbar__mobile-link {
+  display: block;
+  width: 100%;
+  border: none;
+  background: transparent;
+  text-align: left;
+  cursor: pointer;
+  padding: 10px 12px;
+  border-radius: var(--md-sys-shape-corner-small);
+  font-size: 0.875rem;
+  font-weight: 500;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  text-decoration: none;
+  color: var(--md-sys-color-on-surface-variant);
+}
+
+.bc-navbar__mobile-link:hover {
+  color: var(--app-color-gold-action);
+  background-color: var(--md-sys-color-surface);
+}
+
+@media (max-width: 768px) {
+  .bc-navbar__nav {
+    display: none;
+  }
+  .bc-navbar__mobile-btn {
+    display: block;
+  }
+  .bc-navbar__subtitle {
+    display: none;
+  }
+  .bc-navbar__account-name {
+    display: none;
+  }
+}
+
+/* Accesibilidad: reduce movimiento si el usuario lo solicita */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+  }
+}
+
+/*
+ * Tema automatico opcional.
+ * Se aplica solo cuando <html> no tiene data-theme.
+ */
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme]) {
+    color-scheme: dark;
+    --md-sys-color-primary: #8cb9d9;
+    --md-sys-color-on-primary: #002f49;
+    --md-sys-color-primary-container: #123a5a;
+    --md-sys-color-on-primary-container: #cde7f8;
+    --md-sys-color-secondary: #e2c45f;
+    --md-sys-color-on-secondary: #3b2f00;
+    --md-sys-color-secondary-container: #594700;
+    --md-sys-color-on-secondary-container: #f3df9b;
+    --md-sys-color-tertiary: #c9a227;
+    --md-sys-color-on-tertiary: #342a00;
+    --md-sys-color-tertiary-container: #5a4900;
+    --md-sys-color-on-tertiary-container: #ffe08a;
+    --md-sys-color-background: #0d0d0d;
+    --md-sys-color-on-background: #f5f1e8;
+    --md-sys-color-surface: #181a1f;
+    --md-sys-color-on-surface: #f5f1e8;
+    --md-sys-color-surface-variant: #22252b;
+    --md-sys-color-on-surface-variant: #b8c3cc;
+    --md-sys-color-surface-container-lowest: #08090b;
+    --md-sys-color-surface-container-low: #111318;
+    --md-sys-color-surface-container: #181a1f;
+    --md-sys-color-surface-container-high: #22252b;
+    --md-sys-color-surface-container-highest: #2c3037;
+    --md-sys-color-outline: #84909a;
+    --md-sys-color-outline-variant: #354452;
+    --md-sys-color-error: #ffb4ab;
+    --md-sys-color-on-error: #690005;
+    --md-sys-color-error-container: #93000a;
+    --md-sys-color-on-error-container: #ffdad6;
+    --app-color-success: #76ad8c;
+    --app-color-on-success: #082f1d;
+    --app-color-success-container: #1d5035;
+    --app-color-on-success-container: #d1ebdd;
+    --app-color-gold-action: #c9a227;
+    --app-color-on-gold-action: #171202;
+    --app-color-gold-hover: #e0ba3b;
+    --app-color-gold-disabled: #655a3a;
+  }
+}

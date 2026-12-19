@@ -1,0 +1,20 @@
+# Local databases and credentials
+**/db.sqlite3
+**/.env
+**/.env.*
+!**/.env.example
+
+# Local Python environments and cache
+**/venv/
+**/.venv/
+**/__pycache__/
+**/*.py[cod]
+
+# Local Node dependencies and build output
+**/node_modules/
+**/node_modules.old/
+**/dist/
+**/dist-ssr/
+
+# Local editor settings
+.vscode/
